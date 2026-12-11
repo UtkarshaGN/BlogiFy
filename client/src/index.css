@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+@theme{
+  --color-primary:#5044E5;
+}
+
+body {
+  background-color: #F5EDE5;
+}
