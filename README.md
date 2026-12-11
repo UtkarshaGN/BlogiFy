@@ -7,4 +7,5 @@ An AI-powered feature will help admin generate blog content, making content crea
 ##  Target Audience
 - **Blog Readers:** People who want to explore, search, filter and read articles on different topics.
 - **Content Creators:** Writers and bloggers who want to create and publish articles.
-- **Administrators:** Users responsible for managing blog posts, categories and comments through the admin dashboard.
+- **Administrators:** Create, edit, publish and manage blogs and comments.
+
