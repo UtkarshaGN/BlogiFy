@@ -5,11 +5,9 @@ import Sidebar from '../../components/admin/Sidebar'
 function Layout() {
 
 const navigate = useNavigate()
-
   const logOut = ()=>{
     navigate('/')
   }
-  
   return (
     <>
     <div className='py-6 px-6 bg-amber-400'>
