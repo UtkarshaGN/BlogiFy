@@ -9,3 +9,10 @@ An AI-powered feature will help admin generate blog content, making content crea
 - **Content Creators:** Writers and bloggers who want to create and publish articles.
 - **Administrators:** Create, edit, publish and manage blogs and comments.
 
+## Project objectives
+- Provide a clean and user-friendly blogging experience.
+- Allow readers to search and filter articles.
+- Make blog content easy to read.
+- Allow users to post comments and engage with articles.
+- Provide an admin dashboard for content management.
+- Integrate AI to assist with blog content creation.
